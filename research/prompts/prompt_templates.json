@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "description": "Prompt templates for better 3D generation. Iterate and improve.",
+    "version": 1,
+    "last_updated": "2026-05-08"
+  },
+
+  "base_suffixes": {
+    "printable": ", suitable for 3D printing, watertight mesh, no thin walls",
+    "realistic": ", photorealistic materials, high detail",
+    "minimal": ", minimalist design, clean lines, simple geometry"
+  },
+
+  "product_templates": {
+    "phone_stand": {
+      "v1": "a phone stand",
+      "v2": "a minimalist phone stand with cable management slot",
+      "v3": "a 3D printable phone stand, 70 degree viewing angle, solid base, cable slot at back, minimalist design"
+    },
+    "mug": {
+      "v1": "a coffee mug",
+      "v2": "a coffee mug with comfortable handle, 350ml",
+      "v3": "a 3D printable coffee mug, thick walls, ergonomic handle, stable base, 350ml capacity"
+    },
+    "keychain": {
+      "v1": "a keychain",
+      "v2": "a custom keychain with ring hole",
+      "v3": "a 3D printable keychain, flat design, 5mm hole for ring, rounded edges"
+    },
+    "vase": {
+      "v1": "a vase",
+      "v2": "a decorative vase for flowers",
+      "v3": "a 3D printable vase, spiral pattern, stable base, 20cm tall, watertight"
+    },
+    "hook": {
+      "v1": "a wall hook",
+      "v2": "a wall hook for coats",
+      "v3": "a 3D printable wall hook, flat back for mounting, curved hook arm, supports 5kg"
+    }
+  },
+
+  "improvement_notes": {
+    "v1_to_v2": "Add specific features and dimensions",
+    "v2_to_v3": "Add manufacturing constraints (3D printable, watertight, etc.)"
+  }
+}
